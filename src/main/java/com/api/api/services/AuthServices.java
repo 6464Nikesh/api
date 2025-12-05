@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class AuthServices implements UserDetailsService {
     private static final Log log = LogFactory.getLog(AuthServices.class);
+    private static final Log log1 = LogFactory.getLog(AuthServices.class);
 
     private final AuthRepository authRepository;
     private String validationMsg;
